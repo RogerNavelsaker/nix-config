@@ -45,3 +45,5 @@ qemu-iso.log
 .aider*
 .continue/
 .mcp.json
+.den/.cache
+.den/.gc-root

@@ -1,0 +1,6 @@
+include = ["/workspace/common/main"]
+
+packages = ["nx.fish", "nx.age", "nx.curl", "nx.gnupg", "nx.sops"]
+
+[scripts]
+install-rescue-host = 'exec fish "$PWD/scripts/install-rescue-host.fish" "$@"'
