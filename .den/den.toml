@@ -1,6 +1,9 @@
-include = ["/workspace/common/main"]
+include = ["/workspace/common/main", "hub.nix"]
 
 packages = ["nx.fish", "nx.age", "nx.curl", "nx.gnupg", "nx.sops"]
+
+[envs]
+hub = "github:RogerNavelsaker/denhub"
 
 [scripts]
 install-rescue-host = 'exec fish "$PWD/scripts/install-rescue-host.fish" "$@"'
