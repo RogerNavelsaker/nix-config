@@ -1,6 +1,6 @@
 version: '1'
 domains:
-  nixos-rescue: {}
+  - nixos-rescue
 governance:
   max_entries: 100
   warn_entries: 150
